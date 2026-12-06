@@ -1,10 +1,10 @@
 {
-  "name": "nestjs-books-crud-api",
-  "version": "1.0.0",
-  "description": "REST API на NestJS с полным CRUD, DTO и фильтрацией для практического задания КТ 1",
-  "author": "crab1092",
+  "name": "nest-lab",
+  "version": "0.0.1",
+  "description": "",
+  "author": "",
   "private": true,
-  "license": "MIT",
+  "license": "UNLICENSED",
   "type": "module",
   "scripts": {
     "build": "nest build",
@@ -48,4 +48,3 @@
     "vitest": "^4.1.2"
   }
 }
-
